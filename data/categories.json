@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Sofas",
+        "description": "Luxurious sofas for every living space",
+        "image": "https:\/\/images.unsplash.com\/photo-1555041469-a586c61ea9bc?w=800",
+        "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+        "id": 4,
+        "name": "Recliners",
+        "description": "",
+        "image": "\/uploads\/699763d035091_1771529168.jpeg",
+        "created_at": "2026-02-19T09:13:08+00:00"
+    },
+    {
+        "id": 5,
+        "name": "Electric Recliners",
+        "description": "",
+        "image": "\/uploads\/6997637563d30_1771529077.jpeg",
+        "created_at": "2026-02-19T09:13:31+00:00"
+    },
+    {
+        "id": 6,
+        "name": "Wardrobes",
+        "description": "",
+        "image": "",
+        "created_at": "2026-02-19T09:15:02+00:00"
+    },
+    {
+        "id": 7,
+        "name": "Massager Recliner",
+        "description": "",
+        "image": "\/uploads\/699761f78a3db_1771528695.jpeg",
+        "created_at": "2026-02-19T19:18:19+00:00"
+    },
+    {
+        "id": 8,
+        "name": "Garden Set",
+        "description": "Garden Furniture Tables+Chairs",
+        "image": "\/uploads\/69aca8785093f_1772923000.jpeg",
+        "created_at": "2026-03-07T22:36:44+00:00"
+    },
+    {
+        "id": 9,
+        "name": "Chest of Drawer",
+        "description": "",
+        "image": "",
+        "created_at": "2026-03-09T22:27:08+00:00"
+    },
+    {
+        "id": 10,
+        "name": "Drawer Boxes",
+        "description": "",
+        "image": "",
+        "created_at": "2026-03-09T22:28:01+00:00"
+    }
+]

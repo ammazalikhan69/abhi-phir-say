@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "PayPal",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/1200px-PayPal.svg.png",
+        "details": "Send payment to our PayPal account:\nEmail: payments@comfort247.co.uk\n\nPlease include your order number in the payment notes.",
+        "active": true,
+        "created_at": "2026-02-19T00:00:00+00:00"
+    },
+    {
+        "id": 2,
+        "name": "Bank Transfer",
+        "logo": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+        "details": "Bank: Lloyds Bank\nAccount Name: Comfort247 Ltd\nSort Code: 30-99-50\nAccount Number: 12345678\nReference: Your Order Number\n\nPlease allow 1-2 business days for the transfer to be confirmed.",
+        "active": true,
+        "created_at": "2026-02-19T00:00:00+00:00"
+    }
+]
